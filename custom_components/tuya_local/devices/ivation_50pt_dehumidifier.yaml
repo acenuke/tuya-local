@@ -6,6 +6,7 @@ products:
 entities:
   - entity: humidifier
     class: dehumidifier
+    translation_key: extended
     dps:
       - id: 1
         type: boolean
@@ -21,7 +22,6 @@ entities:
         name: current_humidity
       - id: 113
         type: boolean
-        name: mode
         mapping:
           - dps_val: false
             value: normal
